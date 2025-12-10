@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parcel Sandbox</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <form>
+        <div>
+          <input
+            type="text"
+            id="city"
+            placeholder="Type a city"
+            required
+            autofocus
+            class="city"
+          />
+          <input type="submit" value="Search" class="search" />
+        </div>
+      </form>
+      <h1>
+        Sydney NSW, Australia
+        <div class="day">
+          Wednesday 22:00
+          <br />
+          Partly Cloudy
+        </div>
+      </h1>
+      <div class="flex">
+        <div class="emoji">
+          🌤️19<span class="unit">°C | <span class="farenhit">°F</span> </span>
+        </div>
+        <div class="precipitation">
+          Precipitation: 0%
+          <br />
+          Humidity: 77%
+          <br />
+          Wind: 8 km/h
+        </div>
+      </div>
+      <script src="src/app.js"></script>
+    </div>
+  </body>
+</html>
